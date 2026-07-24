@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>August 15 &middot; Family Europe 2025</title>
+<link rel="stylesheet" href="../assets/styles.css">
+</head>
+<body>
+<nav class="topnav"><div class="wrap">
+  <a class="brand" href="../index.html">Family <em>Europe</em> <em>2025</em></a>
+  <div class="navlinks">
+    <a href="../index.html#precruise">Pre-Cruise</a>
+    <a href="../index.html#cruise">Cruise</a>
+    <a href="../index.html#athens">Athens</a>
+  </div>
+</div></nav>
+
+<header class="day-hero athens"><div class="wrap">
+  <span class="tag athens">Athens</span>
+  <div class="num">Day 15 of 17 <span class="sunset-time" data-lat="37.9838" data-lon="23.7275" data-tz="Europe/Athens" data-date="2025-08-15"></span></div>
+  <h1>August 15</h1>
+  <p class="weekday">Friday &middot; Disembarkation &amp; Athens</p>
+  <div class="hotel-line">Staying at King George &mdash; A Luxury Collection Hotel, Syntagma Square</div>
+</div></header>
+
+<div class="wrap">
+<div class="timeline"><h3>Today's plan</h3>
+
+  <div class="event">
+    <div class="etime">8:00</div>
+    <div>
+      <div class="etitle">Disembarkation &mdash; Piraeus Port</div>
+      <div class="enote">Farewell to the MSC cruise. Some guests fly out today: Michelle, George, Mable, Norm, Amanda, Megan &amp; Brodie depart ATH→YYZ on AC 897 at 1:10PM on Aug 16.</div>
+    </div>
+  </div>
+
+  <div class="event">
+    <div class="etime">9:00</div>
+    <div>
+      <div class="etitle">Minibus Transfer &mdash; Piraeus → King George Hotel</div>
+      <div class="enote">Ref ID: 423267. Driver: Kwstas Eleni, +306944330131. Minibus from the port to the hotel in central Athens.</div>
+      <div class="rlinks">
+        <a href="https://www.google.com/maps/search/?api=1&query=King+George+Hotel+Syntagma+Square+Athens" target="_blank" rel="noopener" class="maps">Hotel Maps</a>
+      </div>
+      <div class="event-addr"><div>King George Hotel, Syntagma Square, Athens</div></div>
+    </div>
+  </div>
+
+  <div class="event">
+    <div class="etime">12:15</div>
+    <div>
+      <div class="etitle">Lunch &mdash; Mezze Athens</div>
+      <div class="enote">Reserved. 12–14-person table. Modern Greek mezedes in a relaxed setting near the cathedral.</div>
+      <div class="rlinks">
+        <a href="https://www.google.com/maps/search/?api=1&query=Mezze+Athens+Mitropoleos" target="_blank" rel="noopener" class="maps">Maps</a>
+        <a href="https://mezzeathens.gr" target="_blank" rel="noopener">Website</a>
+      </div>
+      <div class="event-addr"><div>12–14 Mitropoleos St, Athens</div></div>
+    </div>
+  </div>
+
+  <div class="event">
+    <div class="etime">Afternoon</div>
+    <div>
+      <div class="etitle">Walk Around Athens &amp; Varvakios Market</div>
+      <div class="enote">Explore the historic city center. Varvakios Central Municipal Market is Athens' main covered market with extraordinary fish, meat, and spice stalls dating to 1886.</div>
+      <div class="rlinks">
+        <a href="https://www.google.com/maps/search/?api=1&query=Varvakios+Market+Athens" target="_blank" rel="noopener" class="maps">Maps</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="event">
+    <div class="etime">19:30</div>
+    <div>
+      <div class="etitle">Dinner &mdash; TUDOR Hall (7 people)</div>
+      <div class="enote">7th floor of the King George Hotel. Spectacular Acropolis views. Elegant Greek cuisine in one of Athens' most celebrated restaurants.</div>
+      <div class="rlinks">
+        <a href="https://www.google.com/maps/search/?api=1&query=Tudor+Hall+King+George+Athens" target="_blank" rel="noopener" class="maps">Maps</a>
+        <a href="https://tudorhall.gr" target="_blank" rel="noopener">Website</a>
+      </div>
+      <div class="event-addr"><div>King George Hotel, 7th Floor, Syntagma Square, Athens</div></div>
+    </div>
+  </div>
+
+</div>
+
+<div class="photos-section">
+  <h3>Photos from this day</h3>
+  <div class="photo-dropzone" id="dropzone-aug-15">
+    <input type="file" id="fileinput-aug-15" accept="image/*" multiple style="display:none">
+    <span class="dz-label">Drop photos here or click to add</span>
+  </div>
+  <div class="photo-status" id="status-aug-15"></div>
+  <div class="photo-gallery" id="gallery-aug-15"></div>
+</div>
+</div>
+
+<div class="wrap"><div class="pager">
+  <a class="prev" href="aug-14.html">August 14</a>
+  <a class="next" href="aug-16.html">August 16</a>
+</div></div>
+
+<footer><div class="wrap">Family Europe 2025 &middot; <a href="../index.html">Back to all days</a></div></footer>
+<script src="../assets/sunset.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/exif-js/2.3.0/exif.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/firebase/12.15.0/firebase-app-compat.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/firebase/12.15.0/firebase-firestore-compat.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/firebase/12.15.0/firebase-storage-compat.min.js"></script>
+<script src="../assets/firebase-config.js"></script>
+<script src="../assets/photos.js"></script>
+<script>
+(function() {
+  var dayDate = "2025-08-15";
+  var zone = document.getElementById("dropzone-aug-15");
+  var input = document.getElementById("fileinput-aug-15");
+  var status = document.getElementById("status-aug-15");
+  var gallery = document.getElementById("gallery-aug-15");
+  zone.addEventListener('click', function() { input.click(); });
+  if (typeof TripPhotos !== 'undefined') {
+    TripPhotos.initUploadZone(zone, input, status);
+    TripPhotos.renderDayGallery(gallery, dayDate);
+  }
+})();
+</script>
+</body>
+</html>

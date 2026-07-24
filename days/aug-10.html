@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>August 10 &middot; Family Europe 2025</title>
+<link rel="stylesheet" href="../assets/styles.css">
+</head>
+<body>
+<nav class="topnav"><div class="wrap">
+  <a class="brand" href="../index.html">Family <em>Europe</em> <em>2025</em></a>
+  <div class="navlinks">
+    <a href="../index.html#precruise">Pre-Cruise</a>
+    <a href="../index.html#cruise">Cruise</a>
+    <a href="../index.html#athens">Athens</a>
+  </div>
+</div></nav>
+
+<header class="day-hero cruise"><div class="wrap">
+  <span class="tag cruise">Santorini</span>
+  <div class="num">Day 10 of 17 <span class="sunset-time" data-lat="36.3932" data-lon="25.4615" data-tz="Europe/Athens" data-date="2025-08-10"></span></div>
+  <h1>August 10</h1>
+  <p class="weekday">Sunday &middot; Santorini Port Day</p>
+  <div class="hotel-line">🚢 MSC Cruise &mdash; docked at Santorini</div>
+</div></header>
+
+<div class="wrap">
+<div class="timeline"><h3>Today's plan</h3>
+
+  <div class="event">
+    <div class="etime">14:00</div>
+    <div>
+      <div class="etitle">Private Tour &mdash; OceanWave Tours Mini Van</div>
+      <div class="enote">Guide: Marinos. 10 people. 550€ cash remaining. Private island tour hitting the highlights of Santorini — caldera views, villages, and more.</div>
+    </div>
+  </div>
+
+  <div class="event">
+    <div class="etime">Lunch</div>
+    <div>
+      <div class="etitle">Lunch &mdash; Mistelli's</div>
+      <div class="enote">Lunch with caldera views.</div>
+      <div class="rlinks">
+        <a href="https://www.google.com/maps/search/?api=1&query=Mistelli+Santorini" target="_blank" rel="noopener" class="maps">Maps</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="event">
+    <div class="etime">18:30</div>
+    <div>
+      <div class="etitle">Dinner &mdash; Aris Restaurant</div>
+      <div class="enote">14-person reservation in Thira (Fira). Classic Greek mezedes and grilled dishes above the caldera.</div>
+      <div class="rlinks">
+        <a href="https://www.google.com/maps/search/?api=1&query=Aris+Restaurant+Agiou+Mina+Thira+Santorini" target="_blank" rel="noopener" class="maps">Maps</a>
+      </div>
+      <div class="event-addr"><div>Agiou Mina, Thira, Santorini</div></div>
+    </div>
+  </div>
+
+  <div class="event">
+    <div class="etime">Evening</div>
+    <div>
+      <div class="etitle">Oia Tour &mdash; Sunset Views</div>
+      <div class="enote">Oia is world-famous for its sunset. The iconic blue-domed churches and caldera panorama are not to be missed.</div>
+      <div class="rlinks">
+        <a href="https://www.google.com/maps/search/?api=1&query=Oia+Santorini" target="_blank" rel="noopener" class="maps">Maps</a>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<div class="photos-section">
+  <h3>Photos from this day</h3>
+  <div class="photo-dropzone" id="dropzone-aug-10">
+    <input type="file" id="fileinput-aug-10" accept="image/*" multiple style="display:none">
+    <span class="dz-label">Drop photos here or click to add</span>
+  </div>
+  <div class="photo-status" id="status-aug-10"></div>
+  <div class="photo-gallery" id="gallery-aug-10"></div>
+</div>
+</div>
+
+<div class="wrap"><div class="pager">
+  <a class="prev" href="aug-09.html">August 9</a>
+  <a class="next" href="aug-11.html">August 11</a>
+</div></div>
+
+<footer><div class="wrap">Family Europe 2025 &middot; <a href="../index.html">Back to all days</a></div></footer>
+<script src="../assets/sunset.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/exif-js/2.3.0/exif.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/firebase/12.15.0/firebase-app-compat.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/firebase/12.15.0/firebase-firestore-compat.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/firebase/12.15.0/firebase-storage-compat.min.js"></script>
+<script src="../assets/firebase-config.js"></script>
+<script src="../assets/photos.js"></script>
+<script>
+(function() {
+  var dayDate = "2025-08-10";
+  var zone = document.getElementById("dropzone-aug-10");
+  var input = document.getElementById("fileinput-aug-10");
+  var status = document.getElementById("status-aug-10");
+  var gallery = document.getElementById("gallery-aug-10");
+  zone.addEventListener('click', function() { input.click(); });
+  if (typeof TripPhotos !== 'undefined') {
+    TripPhotos.initUploadZone(zone, input, status);
+    TripPhotos.renderDayGallery(gallery, dayDate);
+  }
+})();
+</script>
+</body>
+</html>

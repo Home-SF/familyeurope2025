@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>August 5 &middot; Family Europe 2025</title>
+<link rel="stylesheet" href="../assets/styles.css">
+</head>
+<body>
+<nav class="topnav"><div class="wrap">
+  <a class="brand" href="../index.html">Family <em>Europe</em> <em>2025</em></a>
+  <div class="navlinks">
+    <a href="../index.html#precruise">Pre-Cruise</a>
+    <a href="../index.html#cruise">Cruise</a>
+    <a href="../index.html#athens">Athens</a>
+  </div>
+</div></nav>
+
+<header class="day-hero travel"><div class="wrap">
+  <span class="tag travel">Embarkation</span>
+  <div class="num">Day 05 of 17 <span class="sunset-time" data-lat="43.7384" data-lon="7.4246" data-tz="Europe/Monaco" data-date="2025-08-05"></span></div>
+  <h1>August 5</h1>
+  <p class="weekday">Tuesday &middot; Genoa &rarr; Monte Carlo &rarr; Cruise</p>
+  <div class="hotel-line">🚢 Boarding MSC cruise in Monte Carlo</div>
+</div></header>
+
+<div class="wrap">
+<div class="timeline"><h3>Today's plan</h3>
+
+  <div class="event">
+    <div class="etime">7:40</div>
+    <div>
+      <div class="etitle">Train: Genoa &rarr; Ventimiglia</div>
+      <div class="enote">Regionale 3360. Arrives Ventimiglia 10:03.</div>
+      <div class="rlinks">
+        <a href="https://www.google.com/maps/search/?api=1&query=Genova+Piazza+Principe+train+station" target="_blank" rel="noopener" class="maps">Genova Station</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="event">
+    <div class="etime">10:48</div>
+    <div>
+      <div class="etitle">Train: Ventimiglia &rarr; Monte Carlo</div>
+      <div class="enote">SNCF TER 86028. Arrives Monte Carlo 11:18.</div>
+      <div class="rlinks">
+        <a href="https://www.google.com/maps/search/?api=1&query=Monaco+Monte+Carlo+train+station" target="_blank" rel="noopener" class="maps">Monte Carlo Station</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="event">
+    <div class="etime">Afternoon</div>
+    <div>
+      <div class="etitle">🚢 Cruise Embarkation &mdash; Monte Carlo</div>
+      <div class="enote">Boarding the MSC cruise ship. Welcome aboard! The Mediterranean adventure begins. Check in, explore the ship, and enjoy the departure from the glamorous port of Monte Carlo.</div>
+      <div class="rlinks">
+        <a href="https://www.google.com/maps/search/?api=1&query=Monte+Carlo+cruise+port" target="_blank" rel="noopener" class="maps">Port of Monaco</a>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<div class="photos-section">
+  <h3>Photos from this day</h3>
+  <div class="photo-dropzone" id="dropzone-aug-05">
+    <input type="file" id="fileinput-aug-05" accept="image/*" multiple style="display:none">
+    <span class="dz-label">Drop photos here or click to add</span>
+  </div>
+  <div class="photo-status" id="status-aug-05"></div>
+  <div class="photo-gallery" id="gallery-aug-05"></div>
+</div>
+</div>
+
+<div class="wrap"><div class="pager">
+  <a class="prev" href="aug-04.html">August 4</a>
+  <a class="next" href="aug-06.html">August 6</a>
+</div></div>
+
+<footer><div class="wrap">Family Europe 2025 &middot; <a href="../index.html">Back to all days</a></div></footer>
+<script src="../assets/sunset.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/exif-js/2.3.0/exif.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/firebase/12.15.0/firebase-app-compat.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/firebase/12.15.0/firebase-firestore-compat.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/firebase/12.15.0/firebase-storage-compat.min.js"></script>
+<script src="../assets/firebase-config.js"></script>
+<script src="../assets/photos.js"></script>
+<script>
+(function() {
+  var dayDate = "2025-08-05";
+  var zone = document.getElementById("dropzone-aug-05");
+  var input = document.getElementById("fileinput-aug-05");
+  var status = document.getElementById("status-aug-05");
+  var gallery = document.getElementById("gallery-aug-05");
+  zone.addEventListener('click', function() { input.click(); });
+  if (typeof TripPhotos !== 'undefined') {
+    TripPhotos.initUploadZone(zone, input, status);
+    TripPhotos.renderDayGallery(gallery, dayDate);
+  }
+})();
+</script>
+</body>
+</html>

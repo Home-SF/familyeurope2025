@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>August 16 &middot; Family Europe 2025</title>
+<link rel="stylesheet" href="../assets/styles.css">
+</head>
+<body>
+<nav class="topnav"><div class="wrap">
+  <a class="brand" href="../index.html">Family <em>Europe</em> <em>2025</em></a>
+  <div class="navlinks">
+    <a href="../index.html#precruise">Pre-Cruise</a>
+    <a href="../index.html#cruise">Cruise</a>
+    <a href="../index.html#athens">Athens</a>
+  </div>
+</div></nav>
+
+<header class="day-hero athens"><div class="wrap">
+  <span class="tag athens">Athens</span>
+  <div class="num">Day 16 of 17 <span class="sunset-time" data-lat="37.9838" data-lon="23.7275" data-tz="Europe/Athens" data-date="2025-08-16"></span></div>
+  <h1>August 16</h1>
+  <p class="weekday">Saturday &middot; Athens &mdash; Acropolis Night</p>
+  <div class="hotel-line">Staying at King George &mdash; A Luxury Collection Hotel, Syntagma Square</div>
+</div></header>
+
+<div class="wrap">
+<div class="timeline"><h3>Today's plan</h3>
+
+  <div class="event">
+    <div class="etime">10:25am</div>
+    <div>
+      <div class="etitle">Departures &mdash; Poh Thiam, Wee Kiat, Lyn &amp; K. Oy</div>
+      <div class="enote">ATH→IST TK 1844 at 10:25AM, then IST→BKK TG 901 at 16:30. Poh Thiam &amp; Wee Kiat continue BKK→KUL MH 785 on Aug 22.</div>
+    </div>
+  </div>
+
+  <div class="event">
+    <div class="etime">1:10pm</div>
+    <div>
+      <div class="etitle">Departures &mdash; Michelle, George, Mable, Norm, Amanda, Megan &amp; Brodie</div>
+      <div class="enote">ATH→YYZ AC 897 departs 1:10PM.</div>
+    </div>
+  </div>
+
+  <div class="event">
+    <div class="etime">Lunch</div>
+    <div>
+      <div class="etitle">Lunch &mdash; The Greco's Project</div>
+      <div class="enote">Contemporary Greek cuisine in the Monastiraki area. Creative takes on classic Greek dishes.</div>
+      <div class="rlinks">
+        <a href="https://www.google.com/maps/search/?api=1&query=The+Greco's+Project+Athens" target="_blank" rel="noopener" class="maps">Maps</a>
+        <a href="https://grecosproject.gr" target="_blank" rel="noopener">Website</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="event">
+    <div class="etime">19:00</div>
+    <div>
+      <div class="etitle">Acropolis &amp; Parthenon — Evening Visit</div>
+      <div class="enote">Reservation Code: FDE8FCFFE5. A special evening visit to the Acropolis — the most famous ancient site in the world. The Parthenon glows golden at dusk. One of the great wonders of human civilization.</div>
+      <div class="rlinks">
+        <a href="https://www.google.com/maps/search/?api=1&query=Acropolis+Athens" target="_blank" rel="noopener" class="maps">Maps</a>
+      </div>
+      <div class="event-addr"><div>Acropolis of Athens, Dionysiou Areopagitou, Athens</div></div>
+      <div class="event-map">
+        <iframe src="https://maps.google.com/maps?q=Acropolis+Athens&output=embed" loading="lazy" title="Acropolis map"></iframe>
+        <div class="event-map-cap"><span>Acropolis of Athens</span><a href="https://www.google.com/maps/search/?api=1&query=Acropolis+Athens">Open in Maps →</a></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="event">
+    <div class="etime">20:30</div>
+    <div>
+      <div class="etitle">Dinner &mdash; Ella's Restaurant</div>
+      <div class="enote">Dinner after the Acropolis visit. Modern Greek bistro.</div>
+      <div class="rlinks">
+        <a href="https://www.google.com/maps/search/?api=1&query=Ella's+Restaurant+Athens" target="_blank" rel="noopener" class="maps">Maps</a>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<div class="photos-section">
+  <h3>Photos from this day</h3>
+  <div class="photo-dropzone" id="dropzone-aug-16">
+    <input type="file" id="fileinput-aug-16" accept="image/*" multiple style="display:none">
+    <span class="dz-label">Drop photos here or click to add</span>
+  </div>
+  <div class="photo-status" id="status-aug-16"></div>
+  <div class="photo-gallery" id="gallery-aug-16"></div>
+</div>
+</div>
+
+<div class="wrap"><div class="pager">
+  <a class="prev" href="aug-15.html">August 15</a>
+  <a class="next" href="aug-17.html">August 17</a>
+</div></div>
+
+<footer><div class="wrap">Family Europe 2025 &middot; <a href="../index.html">Back to all days</a></div></footer>
+<script src="../assets/sunset.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/exif-js/2.3.0/exif.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/firebase/12.15.0/firebase-app-compat.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/firebase/12.15.0/firebase-firestore-compat.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/firebase/12.15.0/firebase-storage-compat.min.js"></script>
+<script src="../assets/firebase-config.js"></script>
+<script src="../assets/photos.js"></script>
+<script>
+(function() {
+  var dayDate = "2025-08-16";
+  var zone = document.getElementById("dropzone-aug-16");
+  var input = document.getElementById("fileinput-aug-16");
+  var status = document.getElementById("status-aug-16");
+  var gallery = document.getElementById("gallery-aug-16");
+  zone.addEventListener('click', function() { input.click(); });
+  if (typeof TripPhotos !== 'undefined') {
+    TripPhotos.initUploadZone(zone, input, status);
+    TripPhotos.renderDayGallery(gallery, dayDate);
+  }
+})();
+</script>
+</body>
+</html>

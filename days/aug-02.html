@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>August 2 &middot; Family Europe 2025</title>
+<link rel="stylesheet" href="../assets/styles.css">
+</head>
+<body>
+<nav class="topnav"><div class="wrap">
+  <a class="brand" href="../index.html">Family <em>Europe</em> <em>2025</em></a>
+  <div class="navlinks">
+    <a href="../index.html#precruise">Pre-Cruise</a>
+    <a href="../index.html#cruise">Cruise</a>
+    <a href="../index.html#athens">Athens</a>
+  </div>
+</div></nav>
+
+<header class="day-hero rome"><div class="wrap">
+  <span class="tag rome">Rome &amp; Nice</span>
+  <div class="num">Day 02 of 17 <span class="sunset-time" data-lat="41.9028" data-lon="12.4964" data-tz="Europe/Rome" data-date="2025-08-02"></span></div>
+  <h1>August 2</h1>
+  <p class="weekday">Saturday &middot; Rome arrives / Nice group</p>
+  <div class="hotel-line">Mike, Uwen &amp; Carl &rarr; Hotel Bristol, Rome &middot; Others at Hotel Apollinaire, Nice</div>
+</div></header>
+
+<div class="wrap">
+<div class="timeline"><h3>Today's plan</h3>
+
+  <div class="event">
+    <div class="etime">8:35am</div>
+    <div>
+      <div class="etitle">Mike, Uwen &amp; Carl land FCO (Rome Fiumicino)</div>
+      <div class="enote">UA 232 arrives from Chicago O'Hare. Clearing customs and heading into the city.</div>
+    </div>
+  </div>
+
+  <div class="event">
+    <div class="etime">14:30</div>
+    <div>
+      <div class="etitle">Lunch &mdash; Hosteria Grappolo d'Oro</div>
+      <div class="enote">Classic Roman trattoria near Campo de' Fiori.</div>
+      <div class="rlinks">
+        <a href="https://www.google.com/maps/search/?api=1&query=Hosteria+Grappolo+d'Oro+Rome" target="_blank" rel="noopener" class="maps">Maps</a>
+      </div>
+      <div class="event-addr"><div>Piazza della Cancelleria 80, Rome</div></div>
+    </div>
+  </div>
+
+  <div class="event">
+    <div class="etime">16:00</div>
+    <div>
+      <div class="etitle">Trevi Fountain</div>
+      <div class="enote">Rome's iconic baroque fountain. Go early or late to beat the crowds.</div>
+      <div class="rlinks">
+        <a href="https://www.google.com/maps/search/?api=1&query=Trevi+Fountain+Rome" target="_blank" rel="noopener" class="maps">Maps</a>
+      </div>
+      <div class="event-addr"><div>Piazza di Trevi, Rome</div></div>
+    </div>
+  </div>
+
+  <div class="event">
+    <div class="etime">17:00</div>
+    <div>
+      <div class="etitle">Gelato &mdash; Come Il Latte</div>
+      <div class="enote">Award-winning artisanal gelato, known for natural flavors.</div>
+      <div class="rlinks">
+        <a href="https://www.google.com/maps/search/?api=1&query=Come+Il+Latte+Rome" target="_blank" rel="noopener" class="maps">Maps</a>
+      </div>
+      <div class="event-addr"><div>Via Silvio Spaventa 24/26, Rome</div></div>
+    </div>
+  </div>
+
+  <div class="event">
+    <div class="etime">23:10</div>
+    <div>
+      <div class="etitle">Car to Hotel Bristol</div>
+      <div class="enote">Transfer to hotel for the night.</div>
+      <div class="rlinks">
+        <a href="https://www.google.com/maps/search/?api=1&query=Hotel+Bristol+Rome" target="_blank" rel="noopener" class="maps">Maps</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="event">
+    <div class="etime">All day</div>
+    <div>
+      <div class="etitle">Poh Thiam, Wee Kiat &amp; Lyn &mdash; Nice</div>
+      <div class="enote">Relaxing in Nice. Hotel Apollinaire.</div>
+      <div class="rlinks">
+        <a href="https://www.google.com/maps/search/?api=1&query=Hotel+Apollinaire+Nice" target="_blank" rel="noopener" class="maps">Maps</a>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<div class="photos-section">
+  <h3>Photos from this day</h3>
+  <div class="photo-dropzone" id="dropzone-aug-02">
+    <input type="file" id="fileinput-aug-02" accept="image/*" multiple style="display:none">
+    <span class="dz-label">Drop photos here or click to add</span>
+  </div>
+  <div class="photo-status" id="status-aug-02"></div>
+  <div class="photo-gallery" id="gallery-aug-02"></div>
+</div>
+</div>
+
+<div class="wrap"><div class="pager">
+  <a class="prev" href="aug-01.html">August 1</a>
+  <a class="next" href="aug-03.html">August 3</a>
+</div></div>
+
+<footer><div class="wrap">Family Europe 2025 &middot; <a href="../index.html">Back to all days</a></div></footer>
+<script src="../assets/sunset.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/exif-js/2.3.0/exif.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/firebase/12.15.0/firebase-app-compat.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/firebase/12.15.0/firebase-firestore-compat.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/firebase/12.15.0/firebase-storage-compat.min.js"></script>
+<script src="../assets/firebase-config.js"></script>
+<script src="../assets/photos.js"></script>
+<script>
+(function() {
+  var dayDate = "2025-08-02";
+  var zone = document.getElementById("dropzone-aug-02");
+  var input = document.getElementById("fileinput-aug-02");
+  var status = document.getElementById("status-aug-02");
+  var gallery = document.getElementById("gallery-aug-02");
+  zone.addEventListener('click', function() { input.click(); });
+  if (typeof TripPhotos !== 'undefined') {
+    TripPhotos.initUploadZone(zone, input, status);
+    TripPhotos.renderDayGallery(gallery, dayDate);
+  }
+})();
+</script>
+</body>
+</html>

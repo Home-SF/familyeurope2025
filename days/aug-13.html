@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>August 13 &middot; Family Europe 2025</title>
+<link rel="stylesheet" href="../assets/styles.css">
+</head>
+<body>
+<nav class="topnav"><div class="wrap">
+  <a class="brand" href="../index.html">Family <em>Europe</em> <em>2025</em></a>
+  <div class="navlinks">
+    <a href="../index.html#precruise">Pre-Cruise</a>
+    <a href="../index.html#cruise">Cruise</a>
+    <a href="../index.html#athens">Athens</a>
+  </div>
+</div></nav>
+
+<header class="day-hero cruise"><div class="wrap">
+  <span class="tag cruise">Bodrum</span>
+  <div class="num">Day 13 of 17 <span class="sunset-time" data-lat="37.0344" data-lon="27.4305" data-tz="Europe/Istanbul" data-date="2025-08-13"></span></div>
+  <h1>August 13</h1>
+  <p class="weekday">Wednesday &middot; Bodrum Port Day</p>
+  <div class="hotel-line">🚢 MSC Cruise &mdash; docked at Bodrum · Uber available · Sea Dream I also in port (110 pax)</div>
+</div></header>
+
+<div class="wrap">
+<div class="timeline"><h3>Today's plan</h3>
+
+  <div class="event">
+    <div class="etime">Lunch</div>
+    <div>
+      <div class="etitle">Lunch &mdash; Nokta Döner</div>
+      <div class="enote">Quick and delicious Turkish döner &mdash; a local favorite in Bodrum.</div>
+      <div class="rlinks">
+        <a href="https://www.google.com/maps/search/?api=1&query=Nokta+Doner+Bodrum" target="_blank" rel="noopener" class="maps">Maps</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="event">
+    <div class="etime">Afternoon</div>
+    <div>
+      <div class="etitle">Shopping &mdash; Old Town Bodrum</div>
+      <div class="enote">Bodrum's bazaar is excellent for Turkish textiles (towels, linens), handcrafted jewelry, ceramics, and leather sandals. Great prices at the covered market.</div>
+      <div class="rlinks">
+        <a href="https://www.google.com/maps/search/?api=1&query=Bodrum+Old+Town+bazaar" target="_blank" rel="noopener" class="maps">Maps</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="event">
+    <div class="etime">19:00</div>
+    <div>
+      <div class="etitle">Dinner &mdash; Orfoz Restaurant</div>
+      <div class="enote">14-person reservation confirmed via WhatsApp. Seafood degustation restaurant run by the Bozçağa brothers. One of Turkey's finest seafood experiences &mdash; multi-course tasting menu with the freshest catch of the day.</div>
+      <div class="rlinks">
+        <a href="https://www.google.com/maps/search/?api=1&query=Orfoz+Restaurant+Bodrum+Kumbahce" target="_blank" rel="noopener" class="maps">Maps</a>
+        <a href="https://orfoz.net" target="_blank" rel="noopener">Website</a>
+      </div>
+      <div class="event-addr"><div>Zeki Müren Cd. No:13/1, Kumbahçe, Bodrum &middot; +90 252 316 42 85</div></div>
+    </div>
+  </div>
+
+</div>
+
+<div class="photos-section">
+  <h3>Photos from this day</h3>
+  <div class="photo-dropzone" id="dropzone-aug-13">
+    <input type="file" id="fileinput-aug-13" accept="image/*" multiple style="display:none">
+    <span class="dz-label">Drop photos here or click to add</span>
+  </div>
+  <div class="photo-status" id="status-aug-13"></div>
+  <div class="photo-gallery" id="gallery-aug-13"></div>
+</div>
+</div>
+
+<div class="wrap"><div class="pager">
+  <a class="prev" href="aug-12.html">August 12</a>
+  <a class="next" href="aug-14.html">August 14</a>
+</div></div>
+
+<footer><div class="wrap">Family Europe 2025 &middot; <a href="../index.html">Back to all days</a></div></footer>
+<script src="../assets/sunset.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/exif-js/2.3.0/exif.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/firebase/12.15.0/firebase-app-compat.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/firebase/12.15.0/firebase-firestore-compat.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/firebase/12.15.0/firebase-storage-compat.min.js"></script>
+<script src="../assets/firebase-config.js"></script>
+<script src="../assets/photos.js"></script>
+<script>
+(function() {
+  var dayDate = "2025-08-13";
+  var zone = document.getElementById("dropzone-aug-13");
+  var input = document.getElementById("fileinput-aug-13");
+  var status = document.getElementById("status-aug-13");
+  var gallery = document.getElementById("gallery-aug-13");
+  zone.addEventListener('click', function() { input.click(); });
+  if (typeof TripPhotos !== 'undefined') {
+    TripPhotos.initUploadZone(zone, input, status);
+    TripPhotos.renderDayGallery(gallery, dayDate);
+  }
+})();
+</script>
+</body>
+</html>

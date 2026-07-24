@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>August 3 &middot; Family Europe 2025</title>
+<link rel="stylesheet" href="../assets/styles.css">
+</head>
+<body>
+<nav class="topnav"><div class="wrap">
+  <a class="brand" href="../index.html">Family <em>Europe</em> <em>2025</em></a>
+  <div class="navlinks">
+    <a href="../index.html#precruise">Pre-Cruise</a>
+    <a href="../index.html#cruise">Cruise</a>
+    <a href="../index.html#athens">Athens</a>
+  </div>
+</div></nav>
+
+<header class="day-hero rome"><div class="wrap">
+  <span class="tag rome">Nice</span>
+  <div class="num">Day 03 of 17 <span class="sunset-time" data-lat="43.7102" data-lon="7.2620" data-tz="Europe/Paris" data-date="2025-08-03"></span></div>
+  <h1>August 3</h1>
+  <p class="weekday">Sunday &middot; Nice &mdash; Group assembles</p>
+  <div class="hotel-line">Staying at Hotel Apollinaire, Nice</div>
+</div></header>
+
+<div class="wrap">
+<div class="timeline"><h3>Today's plan</h3>
+
+  <div class="event">
+    <div class="etime">Daytime</div>
+    <div>
+      <div class="etitle">Michelle arrives NCE &mdash; YYZ &rarr; YUL &rarr; NCE</div>
+      <div class="enote">Michelle flies from Toronto via Montréal to Nice.</div>
+    </div>
+  </div>
+
+  <div class="event">
+    <div class="etime">Daytime</div>
+    <div>
+      <div class="etitle">K. Oy arrives Nice</div>
+      <div class="enote">Joining the group at Hotel Apollinaire.</div>
+    </div>
+  </div>
+
+  <div class="event">
+    <div class="etime">Daytime</div>
+    <div>
+      <div class="etitle">Mike, Uwen &amp; Carl &mdash; Travel Nice</div>
+      <div class="enote">Travelling from Rome to Nice to join the full group.</div>
+    </div>
+  </div>
+
+  <div class="event">
+    <div class="etime">20:00</div>
+    <div>
+      <div class="etitle">Dinner &mdash; Trattoria Rosmarino</div>
+      <div class="enote">9 people, outdoor seating, confirmed reservation. A perfect Italian spot in the heart of Nice.</div>
+      <div class="rlinks">
+        <a href="https://www.google.com/maps/search/?api=1&query=Trattoria+Rosmarino+Nice" target="_blank" rel="noopener" class="maps">Maps</a>
+      </div>
+      <div class="event-addr"><div>Nice, France</div></div>
+    </div>
+  </div>
+
+</div>
+
+<div class="photos-section">
+  <h3>Photos from this day</h3>
+  <div class="photo-dropzone" id="dropzone-aug-03">
+    <input type="file" id="fileinput-aug-03" accept="image/*" multiple style="display:none">
+    <span class="dz-label">Drop photos here or click to add</span>
+  </div>
+  <div class="photo-status" id="status-aug-03"></div>
+  <div class="photo-gallery" id="gallery-aug-03"></div>
+</div>
+</div>
+
+<div class="wrap"><div class="pager">
+  <a class="prev" href="aug-02.html">August 2</a>
+  <a class="next" href="aug-04.html">August 4</a>
+</div></div>
+
+<footer><div class="wrap">Family Europe 2025 &middot; <a href="../index.html">Back to all days</a></div></footer>
+<script src="../assets/sunset.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/exif-js/2.3.0/exif.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/firebase/12.15.0/firebase-app-compat.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/firebase/12.15.0/firebase-firestore-compat.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/firebase/12.15.0/firebase-storage-compat.min.js"></script>
+<script src="../assets/firebase-config.js"></script>
+<script src="../assets/photos.js"></script>
+<script>
+(function() {
+  var dayDate = "2025-08-03";
+  var zone = document.getElementById("dropzone-aug-03");
+  var input = document.getElementById("fileinput-aug-03");
+  var status = document.getElementById("status-aug-03");
+  var gallery = document.getElementById("gallery-aug-03");
+  zone.addEventListener('click', function() { input.click(); });
+  if (typeof TripPhotos !== 'undefined') {
+    TripPhotos.initUploadZone(zone, input, status);
+    TripPhotos.renderDayGallery(gallery, dayDate);
+  }
+})();
+</script>
+</body>
+</html>
