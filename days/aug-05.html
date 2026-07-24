@@ -65,7 +65,7 @@
 <div class="photos-section">
   <h3>Photos from this day</h3>
   <div class="photo-dropzone" id="dropzone-aug-05">
-    <input type="file" id="fileinput-aug-05" accept="image/*" multiple style="display:none">
+    <input type="file" id="fileinput-aug-05" accept="image/*,.heic,.heif" multiple style="display:none">
     <span class="dz-label">Drop photos here or click to add</span>
   </div>
   <div class="photo-status" id="status-aug-05"></div>
@@ -80,7 +80,8 @@
 
 <footer><div class="wrap">Family Europe 2025 &middot; <a href="../index.html">Back to all days</a></div></footer>
 <script src="../assets/sunset.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/exif-js/2.3.0/exif.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/heic2any@0.0.4/dist/heic2any.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/exifr@7/dist/lite.umd.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/firebase/12.15.0/firebase-app-compat.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/firebase/12.15.0/firebase-firestore-compat.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/firebase/12.15.0/firebase-storage-compat.min.js"></script>
@@ -95,7 +96,7 @@
   var gallery = document.getElementById("gallery-aug-05");
   zone.addEventListener('click', function() { input.click(); });
   if (typeof TripPhotos !== 'undefined') {
-    TripPhotos.initUploadZone(zone, input, status);
+    TripPhotos.initUploadZone(zone, input, status, { dayDate: dayDate });
     TripPhotos.renderDayGallery(gallery, dayDate);
   }
 })();
